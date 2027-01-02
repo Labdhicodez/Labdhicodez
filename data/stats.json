@@ -1,12 +1,17 @@
 {
-  "publicRepos": 1,
+  "publicRepos": 2,
   "stars": 0,
   "forks": 0,
-  "nonForkRepos": 0,
-  "languages": [],
+  "nonForkRepos": 1,
+  "languages": [
+    {
+      "name": "Python",
+      "bytes": 3573
+    }
+  ],
   "contributionsLast12Months": {
-    "total": 34,
-    "commits": 32,
+    "total": 38,
+    "commits": 35,
     "pullRequests": 0,
     "issues": 0
   }
